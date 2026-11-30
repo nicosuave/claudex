@@ -1,5 +1,7 @@
 # Claudex
 
+**This project is deprecated and its functionality has been merged into [comradex](https://github.com/nicosuave/comradex)**
+
 Use Claude Code alongside Codex in the same desktop window. Claudex adds Claude
 models to the model picker, combines both backends' chats in the sidebar, and
 routes each conversation to its native runtime. GPT chats run through genuine
